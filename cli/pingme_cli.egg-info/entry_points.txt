@@ -1,0 +1,2 @@
+[console_scripts]
+pingme = pingme:cli
